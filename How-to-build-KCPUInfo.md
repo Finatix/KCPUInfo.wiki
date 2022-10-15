@@ -1,1 +1,22 @@
-tbd
+# Requirements
+
+* Linux 
+* CMake
+* GCC C++ compiler
+* KDE Plasma SDK
+* KDE Core addons
+* KDE i10n dev sources
+* KF5 sources
+
+# How to build
+
+In source folder just do the following steps:
+
+* cmake .
+* make
+
+There should be an executable in the src folder.
+
+# Development tools advice
+
+The project is developed with KDevelop, which should be a create choice. If you don't want to use this IDE, you of course can switch to Qt Designer or another C++ IDE.
