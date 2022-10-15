@@ -15,6 +15,8 @@ In source folder just do the following steps:
 * cmake .
 * make
 
+Before building the project again, it could be helpful to do a "make clean" for cleaning up the source folder.
+
 There should be an executable in the src folder.
 
 # Development tools advice
