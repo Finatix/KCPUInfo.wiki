@@ -5,8 +5,11 @@
 * GCC C++ compiler
 * KDE Plasma SDK
 * KDE Core addons
-* KDE i10n dev sources
 * KF5 sources
+* Ki18n-devel
+* Qt5-core-devel
+* Qt5-Widgets-devel
+* ECM-Devel
 
 # How to build
 
